@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Academic portfolio of AI, accounting, finance and data analytics projects.">
+<title>Sonu Kshetry | AI Portfolio</title>
+<style>
+:root{color-scheme:light;--ink:#172821;--muted:#52645b;--green:#246344;--paper:#f8faf8;--line:#dce5df}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--green);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.container{max-width:1120px;padding:0 28px;margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;flex-wrap:wrap;padding:16px 0}
+.brand{font-size:1.04rem;font-weight:700;color:var(--ink);text-decoration:none}
+.navlinks{display:flex;gap:20px;flex-wrap:wrap}
+.navlinks a{font-size:.875rem;text-decoration:none;color:var(--muted)}
+.navlinks a:hover{text-decoration:underline;color:var(--green)}
+.hero{padding:76px 0 64px;border-bottom:1px solid var(--line);background:#edf4ee}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;letter-spacing:-.055em;max-width:780px;margin:12px 0 22px}
+.eyebrow{font-size:.93rem;font-weight:650;color:var(--green)}
+.hero p{font-size:1.105rem;color:var(--muted);max-width:730px;margin:0 0 26px}
+.action{display:inline-block;padding:11px 20px;background:var(--green);color:white;border-radius:6px;text-decoration:none;font-weight:600}
+.action:hover{background:#174b32}
+main{padding:44px 0 48px}
+.project-section{margin:0 0 48px;scroll-margin-top:24px}
+h2{font-size:clamp(1.25rem,3vw,1.65rem);letter-spacing:-.025em;margin:0 0 16px}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.project{background:white;border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;padding:21px;min-height:200px;overflow-wrap:anywhere}
+.meta{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;color:var(--green);font-size:.78rem;font-weight:650}
+.ongoing{color:#80520a;background:#fff2d5;border-radius:4px;padding:0 6px}
+.project h3{margin:8px 0 8px;line-height:1.3;font-size:1.13rem;letter-spacing:-.015em}
+.project p{font-size:.93rem;color:var(--muted);margin:0 0 18px}
+.links{display:flex;gap:6px 15px;flex-wrap:wrap;margin-top:auto;font-size:.84rem;font-weight:600}
+footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.87rem;background:#fff}
+@media(max-width:850px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:530px){.container{padding:0 18px}.project-grid{grid-template-columns:1fr}.hero{padding:50px 0 42px}.navlinks{gap:12px}.project{min-height:0}nav{gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav aria-label="Portfolio navigation"><a class="brand" href="#home">Sonu Kshetry</a><div class="navlinks"><a href="#assignment-1">Assignment 1</a><a href="#assignment-2">Assignment 2</a><a href="#assignment-3">Assignment 3</a><a href="#additional">Other projects</a></div></nav></div></header>
+<section class="hero" id="home"><div class="container"><div class="eyebrow">MSc Accounting and Finance · University of Southern Denmark</div><h1>My AI &amp; analytics portfolio</h1><p>I am a master's student exploring how artificial intelligence can support accounting, finance and business decisions. This portfolio brings together my coursework, research experiments and practical applications, with an emphasis on both the benefits and limitations of AI.</p><a class="action" href="#assignment-1">Explore my projects</a></div></section>
+<main><div class="container">
+<section class="project-section" id="assignment-1"><h2>AI in Accounting and Business — Assignment 1</h2><div class="project-grid">
+<article class="project"><div class="meta"><span>Text analysis</span></div><h3>Annual report analysis</h3><p>Explored the presentation of Copenhagen-listed companies&#x27; annual reports, using AI-assisted analysis to study report complexity and presentation.</p></article>
+<article class="project"><div class="meta"><span>Document processing</span></div><h3>Invoice extraction</h3><p>Tested approaches for extracting structured information from invoices and evaluated the accuracy of the extracted fields.</p></article>
+<article class="project"><div class="meta"><span>Accounting analytics</span></div><h3>Purchase card audit</h3><p>Worked with purchase-card transaction data to support an audit-focused analysis.</p></article>
+<article class="project"><div class="meta"><span>Data exploration</span></div><h3>Pokémon case</h3><p>Used an AI-assisted project workflow to explore and organize data in a Pokémon-themed case.</p><div class=links><a href="https://github.com/sonukshetry41/Pokemon-case" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a></div></article>
+<article class="project"><div class="meta"><span>Question answering</span></div><h3>Company policy assistant</h3><p>Developed an assistant for working with company policy information and answering policy-related questions.</p><div class=links><a href="https://github.com/sonukshetry41/company-policy-assistant" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a></div></article>
+<article class="project"><div class="meta"><span>Machine learning</span></div><h3>Hotel overbooking</h3><p>Applied machine-learning methods to a hotel overbooking decision problem.</p></article>
+</div></section>
+<section class="project-section" id="assignment-2"><h2>AI in Accounting and Business — Assignment 2</h2><div class="project-grid">
+<article class="project"><div class="meta"><span>AI-assisted learning</span></div><h3>Exam Studio</h3><p>Worked on an AI-supported exam preparation project.</p></article>
+<article class="project"><div class="meta"><span>Business automation</span></div><h3>Customer experience workflow</h3><p>Explored AI-assisted workflows for customer experience tasks.</p></article>
+<article class="project"><div class="meta"><span>Customer service</span></div><h3>Pizza support workflow</h3><p>Developed an AI-supported customer service workflow for a pizza business case.</p></article>
+<article class="project"><div class="meta"><span>Predictive analytics</span></div><h3>Build a Case: bankruptcy prediction</h3><p>Compared logistic regression and random forest models using financial ratios from Polish companies. Explored class imbalance, missing values and model evaluation.</p></article>
+<article class="project"><div class="meta"><span>Language models</span></div><h3>Build an LLM: Internet to AI Assistant</h3><p>Worked through a small language-model development pipeline, including text preparation, model training and supervised examples.</p><div class=links><a href="https://github.com/sonukshetry41/Internet-to-AI-Assistant" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a></div></article>
+</div></section>
+<section class="project-section" id="assignment-3"><h2>AI in Accounting and Business — Assignment 3</h2><div class="project-grid">
+<article class="project"><div class="meta"><span>AI reliability</span></div><h3>Sycophancy</h3><p>Investigated how AI responds to user beliefs, social judgments, misleading research takeaways and differing personas. Completed four subcases examining AI alignment and reliability.</p></article>
+<article class="project"><div class="meta"><span>AI-generated content</span></div><h3>Trendslop</h3><p>Conducted an experiment on trendslop and prepared a report documenting the analysis.</p></article>
+<article class="project"><div class="meta"><span>Finance research</span></div><h3>Stock forecasting replication</h3><p>Replicated a finding from research by López-Lira and Tang using public replication data, and tested the robustness of the reported news-based portfolio returns.</p></article>
+<article class="project"><div class="meta"><span>AI application</span></div><h3>AI job interview simulator</h3><p>Built an AI-powered interview practice application with a curated knowledge base and recorded interview transcripts.</p><div class=links><a href="https://ai-job-interview-simulator.onrender.com" target="_blank" rel="noopener noreferrer">Live application <span aria-hidden="true">↗</span></a><a href="https://github.com/sonukshetry41/AI-Job-Interview-Simulator" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a></div></article>
+<article class="project"><div class="meta"><span>Responsible AI</span><span class=ongoing>Ongoing</span></div><h3>Ethical and environmental costs of AI</h3><p>Proposed an investigation of ethical risks, energy use, emissions and resource consumption, with a focus on responsible and efficient business adoption. The investigation will follow the proposal.</p></article>
+</div></section>
+<section class="project-section" id="additional"><h2>Additional AI and analytics projects</h2><div class="project-grid">
+<article class="project"><div class="meta"><span>Interactive learning</span></div><h3>Accounting Exam Lab</h3><p>Built a practice website for accounting data analytics tasks with answer checking, hints and feedback.</p><div class=links><a href="https://sonukshetry41.github.io/Accounting-Exam-Lab/" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a><a href="https://github.com/sonukshetry41/Accounting-Exam-Lab" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a></div></article>
+<article class="project"><div class="meta"><span>Computer vision</span></div><h3>Shelf detection</h3><p>Compared computer vision approaches to identify products on shelves in a practical retail case.</p></article>
+<article class="project"><div class="meta"><span>AI research</span></div><h3>Strategic decision-making replication</h3><p>Compared responses from two language models across strategic and financing scenarios in a controlled experiment.</p></article>
+<article class="project"><div class="meta"><span>Data analytics</span></div><h3>Museum visitor demand</h3><p>Prepared an analytical presentation on museum visitor demand as part of data analytics coursework.</p></article>
+</div></section>
+</div></main>
+<footer><div class="container">Sonu Kshetry · Academic AI portfolio</div></footer>
+</body></html>
